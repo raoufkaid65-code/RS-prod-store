@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10131b">
+  <title>RS prod | Boutique</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">RS</span><span>RS <b>prod</b><small>ACCESSOIRES & TECHNOLOGIE</small></span></a>
+  <nav><a href="#catalogue">Boutique</a><a href="#categories">Catégories</a><a href="#contact">Contact</a></nav>
+  <button class="cart-button" id="openCart">Panier <span id="cartCount">0</span></button>
+</header>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">LA TECHNOLOGIE À PORTÉE DE MAIN</span>
+    <h1>Les accessoires qu’il vous faut.<em> Au bon prix.</em></h1>
+    <p>Découvrez notre sélection d’accessoires pour smartphones et profitez d’un service simple et rapide.</p>
+    <a class="primary-btn" href="#catalogue">Découvrir la boutique</a>
+  </div>
+  <div class="hero-art"><div class="orbit"></div><div class="hero-chip">RS<br><b>prod</b></div><span class="float-tag">QUALITÉ • SERVICE • CONFIANCE</span></div>
+</section>
+<main>
+  <section class="section" id="categories"><div class="section-head"><div><span class="eyebrow">PARCOURIR</span><h2>Nos catégories</h2></div></div><div id="categoryList" class="category-list"><button class="category active" data-category="">Tout voir</button></div></section>
+  <section class="section" id="catalogue">
+    <div class="section-head"><div><span class="eyebrow">NOTRE SÉLECTION</span><h2>Nos produits</h2><p class="muted" id="productCount"></p></div>
+      <div class="filters"><input id="searchInput" type="search" placeholder="Rechercher un produit…"><select id="sortSelect"><option value="new">Plus récents</option><option value="priceAsc">Prix croissant</option><option value="priceDesc">Prix décroissant</option><option value="name">Nom A-Z</option></select></div>
+    </div>
+    <div id="productsGrid" class="products-grid"><div class="loading">Chargement des produits…</div></div>
+  </section>
+</main>
+<footer id="contact"><div class="brand"><span class="brand-mark">RS</span><span>RS <b>prod</b><small>ACCESSOIRES & TECHNOLOGIE</small></span></div><p>Votre satisfaction est notre priorité.</p><p class="muted">© <span id="year"></span> RS prod. Tous droits réservés.</p><a href="admin.html" class="admin-link">Administration</a></footer>
+
+<div class="overlay" id="productOverlay"><article class="modal product-modal"><button class="close" data-close="productOverlay">×</button><div id="productDetail"></div></article></div>
+<div class="overlay" id="cartOverlay"><aside class="drawer"><button class="close" data-close="cartOverlay">×</button><h2>Votre panier</h2><div id="cartItems"></div><div class="cart-total"><span>Total</span><b id="cartTotal">0 DA</b></div>
+<form id="orderForm" class="order-form"><h3>Informations de livraison</h3><div class="two"><input name="firstName" placeholder="Prénom" required><input name="lastName" placeholder="Nom" required></div><input name="phone" type="tel" placeholder="Numéro de téléphone" required><div class="two"><input name="wilaya" placeholder="Wilaya" required><input name="commune" placeholder="Commune" required></div><textarea name="address" placeholder="Adresse de livraison" required></textarea><button class="primary-btn full" type="submit">Commander via WhatsApp</button><small class="muted">Votre commande sera préparée dans WhatsApp pour confirmation.</small></form></aside></div>
+<div id="toast" class="toast"></div>
+<script src="config.js"></script><script type="module" src="app.js"></script>
+</body></html>
